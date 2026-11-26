@@ -1,0 +1,23 @@
+{
+    "admin": {
+        "username": "admin",
+        "password_hash": "95c20b1fc082ad49639fcc944833748a:25b04d572fb578fe887d55f4e416e69d26b8d245877da43c18c0dabd29d00850",
+        "name": "Enterprise Admin",
+        "email": "admin@retailai360.com",
+        "role": "Admin"
+    },
+    "lavanya": {
+        "username": "lavanya",
+        "password_hash": "f34b0e87be55606db686b0fd816e8a03:6c00642f5fa39a07daea120eefbfd781873d786b97eaedcfbdce1fb88906a6cc",
+        "name": "Lavanya",
+        "email": "lavanya@gmail.com",
+        "role": "Staff"
+    },
+    "raju": {
+        "username": "raju",
+        "password_hash": "a27a00058123806972d7219bf5cef8af:bd072c4f7487cd5b9fa3111f2804d66810e9ce7e380d62b739dd30d9be767fae",
+        "name": "Raju",
+        "email": "raju@gmail.com",
+        "role": "Manager"
+    }
+}
